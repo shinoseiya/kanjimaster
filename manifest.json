@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "物語漢字ドリル",
-  "short_name": "物語漢字",
+  "name": "漢字マスター QUEST",
+  "short_name": "漢字マスター",
   "lang": "ja",
   "start_url": "./",
   "scope": "./",
