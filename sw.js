@@ -1,10 +1,10 @@
 const prefix = "story-kanji:" + self.registration.scope + ":";
-const cacheName = prefix + "v4";
+const cacheName = prefix + "v5";
 const url = path => new URL(path, self.registration.scope).href;
 const assets = [
   "./", "./index.html", "./style.css", "./manifest.json",
   "./js/app.js", "./js/quiz.js", "./js/storage.js", "./js/statistics.js", "./js/handwriting.js", "./js/hint.js",
-  "./icons/icon-192.png", "./icons/icon-512.png", "./data/kanji-grades.json",
+  "./icons/icon-192.png", "./icons/icon-512.png", "./icons/quest-book.png", "./data/kanji-grades.json",
   ...Array.from({ length: 6 }, (_, i) => "./data/grade" + (i + 1) + ".json"),
 ];
 const assetURLs = new Set(assets.map(url));
