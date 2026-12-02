@@ -1,0 +1,83 @@
+[
+  {
+    "id": "K000001",
+    "grade": 1,
+    "kanji": [
+      "白"
+    ],
+    "word": "白い",
+    "reading": "しろい",
+    "partOfSpeech": "形容詞",
+    "sentenceBefore": "小さなまどから、",
+    "question": "しろい",
+    "answer": "白い",
+    "sentenceAfter": "うさぎが顔を出した。",
+    "alternativeAnswers": [],
+    "category": "ファンタジー"
+  },
+  {
+    "id": "K000002",
+    "grade": 1,
+    "kanji": [
+      "山"
+    ],
+    "word": "山",
+    "reading": "やま",
+    "partOfSpeech": "名詞",
+    "sentenceBefore": "おじいちゃんと、朝早く",
+    "question": "やま",
+    "answer": "山",
+    "sentenceAfter": "にのぼった。",
+    "alternativeAnswers": [],
+    "category": "家族"
+  },
+  {
+    "id": "K000003",
+    "grade": 1,
+    "kanji": [
+      "雨"
+    ],
+    "word": "雨",
+    "reading": "あめ",
+    "partOfSpeech": "名詞",
+    "sentenceBefore": "とちゅうで",
+    "question": "あめ",
+    "answer": "雨",
+    "sentenceAfter": "がふり、二人は大きな木の下にかくれた。",
+    "alternativeAnswers": [],
+    "category": "冒険"
+  },
+  {
+    "id": "K000004",
+    "grade": 1,
+    "kanji": [
+      "青",
+      "空"
+    ],
+    "word": "青空",
+    "reading": "あおぞら",
+    "partOfSpeech": "名詞",
+    "sentenceBefore": "くもが流れていくと、まどいっぱいに",
+    "question": "あおぞら",
+    "answer": "青空",
+    "sentenceAfter": "が広がった。",
+    "alternativeAnswers": [],
+    "category": "自然"
+  },
+  {
+    "id": "K000005",
+    "grade": 1,
+    "kanji": [
+      "見"
+    ],
+    "word": "見る",
+    "reading": "みる",
+    "partOfSpeech": "動詞",
+    "sentenceBefore": "ぼくは、草のかげから出てきた虫をそっと",
+    "question": "みた",
+    "answer": "見た",
+    "sentenceAfter": "。",
+    "alternativeAnswers": [],
+    "category": "自然"
+  }
+]

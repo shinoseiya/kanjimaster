@@ -1,0 +1,85 @@
+[
+  {
+    "id": "K000016",
+    "grade": 4,
+    "kanji": [
+      "約",
+      "束"
+    ],
+    "word": "約束",
+    "reading": "やくそく",
+    "partOfSpeech": "名詞",
+    "sentenceBefore": "来年もこの木の下で会おうと、二人は",
+    "question": "やくそく",
+    "answer": "約束",
+    "sentenceAfter": "した。",
+    "alternativeAnswers": [],
+    "category": "友情"
+  },
+  {
+    "id": "K000017",
+    "grade": 4,
+    "kanji": [
+      "観",
+      "察"
+    ],
+    "word": "観察",
+    "reading": "かんさつ",
+    "partOfSpeech": "名詞",
+    "sentenceBefore": "理科の時間に、葉のうらにいる小さな虫を",
+    "question": "かんさつ",
+    "answer": "観察",
+    "sentenceAfter": "した。",
+    "alternativeAnswers": [],
+    "category": "学校生活"
+  },
+  {
+    "id": "K000018",
+    "grade": 4,
+    "kanji": [
+      "願"
+    ],
+    "word": "願う",
+    "reading": "ねがう",
+    "partOfSpeech": "動詞",
+    "sentenceBefore": "ユウは星を見上げ、旅に出た姉が元気でいるようにと",
+    "question": "ねがった",
+    "answer": "願った",
+    "sentenceAfter": "。",
+    "alternativeAnswers": [],
+    "category": "家族"
+  },
+  {
+    "id": "K000019",
+    "grade": 4,
+    "kanji": [
+      "城"
+    ],
+    "word": "城",
+    "reading": "しろ",
+    "partOfSpeech": "名詞",
+    "sentenceBefore": "見張りの兵が、山の上の",
+    "question": "しろ",
+    "answer": "城",
+    "sentenceAfter": "から村を見おろした。",
+    "alternativeAnswers": [],
+    "category": "歴史物語"
+  },
+  {
+    "id": "K000020",
+    "grade": 4,
+    "kanji": [
+      "満",
+      "月"
+    ],
+    "word": "満月",
+    "reading": "まんげつ",
+    "partOfSpeech": "名詞",
+    "sentenceBefore": "波の音を聞きながら、海からのぼる丸い",
+    "question": "まんげつ",
+    "answer": "満月",
+    "sentenceAfter": "をながめた。",
+    "alternativeAnswers": [],
+    "category": "旅行"
+  }
+]

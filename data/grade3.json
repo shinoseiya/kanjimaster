@@ -1,0 +1,85 @@
+[
+  {
+    "id": "K000011",
+    "grade": 3,
+    "kanji": [
+      "図",
+      "書",
+      "館"
+    ],
+    "word": "図書館",
+    "reading": "としょかん",
+    "partOfSpeech": "名詞",
+    "sentenceBefore": "雨がやむまで、駅前の",
+    "question": "としょかん",
+    "answer": "図書館",
+    "sentenceAfter": "で海の絵本を読んだ。",
+    "alternativeAnswers": [],
+    "category": "旅行"
+  },
+  {
+    "id": "K000012",
+    "grade": 3,
+    "kanji": [
+      "取"
+    ],
+    "word": "取る",
+    "reading": "とる",
+    "partOfSpeech": "動詞",
+    "sentenceBefore": "ミナはたなの上の古い本を手に",
+    "question": "とった",
+    "answer": "取った",
+    "sentenceAfter": "。",
+    "alternativeAnswers": [],
+    "category": "推理"
+  },
+  {
+    "id": "K000013",
+    "grade": 3,
+    "kanji": [
+      "進"
+    ],
+    "word": "進む",
+    "reading": "すすむ",
+    "partOfSpeech": "動詞",
+    "sentenceBefore": "二人は暗い森の中を、足もとに気をつけて",
+    "question": "すすんだ",
+    "answer": "進んだ",
+    "sentenceAfter": "。",
+    "alternativeAnswers": [],
+    "category": "冒険"
+  },
+  {
+    "id": "K000014",
+    "grade": 3,
+    "kanji": [
+      "深"
+    ],
+    "word": "深い",
+    "reading": "ふかい",
+    "partOfSpeech": "形容詞",
+    "sentenceBefore": "月が出ると、",
+    "question": "ふかい",
+    "answer": "深い",
+    "sentenceAfter": "谷の底にも細い光がとどいた。",
+    "alternativeAnswers": [],
+    "category": "自然"
+  },
+  {
+    "id": "K000015",
+    "grade": 3,
+    "kanji": [
+      "発",
+      "見"
+    ],
+    "word": "発見",
+    "reading": "はっけん",
+    "partOfSpeech": "名詞",
+    "sentenceBefore": "古い地図にない島の",
+    "question": "はっけん",
+    "answer": "発見",
+    "sentenceAfter": "を知らせるため、船は港へ向かった。",
+    "alternativeAnswers": [],
+    "category": "冒険"
+  }
+]

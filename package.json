@@ -1,0 +1,9 @@
+{
+  "name": "monogatari-kanji-drill",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node validate.mjs",
+    "test": "node --test test/core.test.mjs"
+  }
+}

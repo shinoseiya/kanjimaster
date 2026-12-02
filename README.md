@@ -92,4 +92,3 @@ node --test test/core.test.mjs
 - iPhone・iPad・Androidの実機でのインストール、端末ごとの字体、実際のタッチペンによる操作は未確認です。
 
 
-

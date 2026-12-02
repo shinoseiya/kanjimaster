@@ -1,0 +1,87 @@
+[
+  {
+    "id": "K000021",
+    "grade": 5,
+    "kanji": [
+      "慣"
+    ],
+    "word": "慣れる",
+    "reading": "なれる",
+    "partOfSpeech": "動詞",
+    "sentenceBefore": "新しいやり方にも、だいぶ",
+    "question": "なれた",
+    "answer": "慣れた",
+    "sentenceAfter": "。",
+    "alternativeAnswers": [],
+    "category": "日常生活"
+  },
+  {
+    "id": "K000022",
+    "grade": 5,
+    "kanji": [
+      "歴",
+      "史"
+    ],
+    "word": "歴史",
+    "reading": "れきし",
+    "partOfSpeech": "名詞",
+    "sentenceBefore": "おばあちゃんは、百年前の写真を見せながら町の",
+    "question": "れきし",
+    "answer": "歴史",
+    "sentenceAfter": "を話してくれた。",
+    "alternativeAnswers": [],
+    "category": "歴史物語"
+  },
+  {
+    "id": "K000023",
+    "grade": 5,
+    "kanji": [
+      "準",
+      "備"
+    ],
+    "word": "準備",
+    "reading": "じゅんび",
+    "partOfSpeech": "名詞",
+    "sentenceBefore": "夜明けに出発できるよう、みんなで旅の",
+    "question": "じゅんび",
+    "answer": "準備",
+    "sentenceAfter": "をした。",
+    "alternativeAnswers": [],
+    "category": "旅行"
+  },
+  {
+    "id": "K000024",
+    "grade": 5,
+    "kanji": [
+      "迷"
+    ],
+    "word": "迷う",
+    "reading": "まよう",
+    "partOfSpeech": "動詞",
+    "sentenceBefore": "分かれ道の先はどちらも暗く、どっちへ行くか",
+    "question": "まよった",
+    "answer": "迷った",
+    "sentenceAfter": "。",
+    "alternativeAnswers": [],
+    "category": "冒険"
+  },
+  {
+    "id": "K000025",
+    "grade": 5,
+    "kanji": [
+      "完",
+      "全",
+      "燃",
+      "焼"
+    ],
+    "word": "完全燃焼",
+    "reading": "かんぜんねんしょう",
+    "partOfSpeech": "四字熟語",
+    "sentenceBefore": "最後まで力いっぱい走ったリレーを、兄は「",
+    "question": "かんぜんねんしょう",
+    "answer": "完全燃焼",
+    "sentenceAfter": "だった」とふり返った。",
+    "alternativeAnswers": [],
+    "category": "学校生活"
+  }
+]

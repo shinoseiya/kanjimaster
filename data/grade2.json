@@ -1,0 +1,84 @@
+[
+  {
+    "id": "K000006",
+    "grade": 2,
+    "kanji": [
+      "合",
+      "図"
+    ],
+    "word": "合図",
+    "reading": "あいず",
+    "partOfSpeech": "名詞",
+    "sentenceBefore": "ゆいが手を二回たたくと、それを",
+    "question": "あいず",
+    "answer": "合図",
+    "sentenceAfter": "に、みんなが走り出した。",
+    "alternativeAnswers": [],
+    "category": "学校生活"
+  },
+  {
+    "id": "K000007",
+    "grade": 2,
+    "kanji": [
+      "手",
+      "紙"
+    ],
+    "word": "手紙",
+    "reading": "てがみ",
+    "partOfSpeech": "名詞",
+    "sentenceBefore": "引っこした友だちから、絵のついた",
+    "question": "てがみ",
+    "answer": "手紙",
+    "sentenceAfter": "がとどいた。",
+    "alternativeAnswers": [],
+    "category": "友情"
+  },
+  {
+    "id": "K000008",
+    "grade": 2,
+    "kanji": [
+      "鳴"
+    ],
+    "word": "鳴く",
+    "reading": "なく",
+    "partOfSpeech": "動詞",
+    "sentenceBefore": "しずかな夜に、庭でコオロギが一度だけ",
+    "question": "ないた",
+    "answer": "鳴いた",
+    "sentenceAfter": "。",
+    "alternativeAnswers": [],
+    "category": "自然"
+  },
+  {
+    "id": "K000009",
+    "grade": 2,
+    "kanji": [
+      "帰"
+    ],
+    "word": "帰る",
+    "reading": "かえる",
+    "partOfSpeech": "動詞",
+    "sentenceBefore": "夕やけにせなかをおされて、二人は家へ",
+    "question": "かえった",
+    "answer": "帰った",
+    "sentenceAfter": "。",
+    "alternativeAnswers": [],
+    "category": "日常生活"
+  },
+  {
+    "id": "K000010",
+    "grade": 2,
+    "kanji": [
+      "作"
+    ],
+    "word": "作る",
+    "reading": "つくる",
+    "partOfSpeech": "動詞",
+    "sentenceBefore": "兄といっしょに、空き箱で小さな船を",
+    "question": "つくった",
+    "answer": "作った",
+    "sentenceAfter": "。",
+    "alternativeAnswers": [],
+    "category": "家族"
+  }
+]
