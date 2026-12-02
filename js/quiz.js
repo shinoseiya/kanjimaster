@@ -30,9 +30,12 @@ export function validateQuestions(groups, table) {
       if (!chars.length || q.kanji.length !== chars.length || chars.some(c => !q.kanji.includes(c))) {
         errors.push(q.id + " の漢字一覧と正解が一致しません。");
       }
-      if (q.grade !== grade || Math.max(...chars.map(c => levels.get(c) || Infinity)) !== grade ||
+      const gradeMatches = q.category === "社会"
+        ? q.sourceGrade === grade
+        : Math.max(...chars.map(c => levels.get(c) || Infinity)) === grade;
+      if (q.grade !== grade || !gradeMatches ||
           q.alternativeAnswers.some(answer => typeof answer !== "string" || !answer.trim() ||
-          [...answer.matchAll(/\p{Script=Han}/gu)].some(([c]) => !levels.has(c) || levels.get(c) > grade))) {
+          (q.category !== "社会" && [...answer.matchAll(/\p{Script=Han}/gu)].some(([c]) => !levels.has(c) || levels.get(c) > grade)))) {
         errors.push(q.id + " の学年または解答の漢字が不正です。");
       }
     });

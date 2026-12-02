@@ -12,11 +12,11 @@ const [a, b, c, d, e] = bank;
 const attempt = (q, id, hint, result, at = 1) =>
   ({ id, type: "attempt", questionId: q.id, at, hint, result });
 
-test("6学年30問と問題追加", () => {
-  assert.equal(bank.length, 30);
-  assert.deepEqual(groups.map(group => group.length), [5, 5, 5, 5, 5, 5]);
-  assert.equal(validateQuestions([[...groups[0], { ...a, id: "K123456" }], ...groups.slice(1)], table).length, 31);
-  assert.equal(a.sentenceBefore + a.question + a.sentenceAfter, "小さなまどから、しろいうさぎが顔を出した。");
+test("CSV由来の6学年5,000問と問題追加", () => {
+  assert.equal(bank.length, 5000);
+  assert.deepEqual(groups.map(group => group.length), [360, 655, 789, 970, 980, 1246]);
+  assert.equal(validateQuestions([[...groups[0], { ...a, id: "K123456" }], ...groups.slice(1)], table).length, bank.length + 1);
+  assert.equal(a.sentenceBefore + a.question + a.sentenceAfter, "村の向こうには、大きなやまがそびえていた。");
 });
 
 test("ID重複・欠落・不正学年・範囲外の漢字を拒否", () => {
@@ -31,7 +31,7 @@ test("ID重複・欠落・不正学年・範囲外の漢字を拒否", () => {
 test("学年と上限・未出題・苦手順・間違いとヒント履歴・直前問題の回避", () => {
   const { records } = summarize([attempt(a,"1",0,"A"), attempt(b,"2",1,"B"),
     attempt(c,"3",2,"C"), attempt(d,"4",0,"D")]);
-  const select = (mode, previous) => selectQuestions(bank, records, { grades: [1], count: 50, mode }, previous, () => 0.5);
+  const select = (mode, previous) => selectQuestions([a, b, c, d, e, groups[1][0]], records, { grades: [1], count: 50, mode }, previous, () => 0.5);
   assert.deepEqual(select("weak"), [d, c, b, e, a]);
   assert.equal(select("unseen")[0], e);
   assert.deepEqual(select("wrong"), [d]);
@@ -56,3 +56,16 @@ test("判定訂正・離脱・連続正解・バックアップ往復", () => {
   assert.throws(() => decodeBackup({ version: 1, events: [...list, list[0]] }), /ID/);
 });
 
+
+test("社会はCSVの学年で出題し、配当表外の漢字も使える", () => {
+  const socialByGrade = groups.map(group => group.filter(q => q.category === "社会"));
+  assert.deepEqual(socialByGrade.map(group => group.length), [0, 0, 0, 141, 120, 273]);
+  const social = socialByGrade.flat().find(q => q.kanji.some(char => !table.join("").includes(char)));
+  assert.ok(social);
+  assert.ok(selectQuestions([social], new Map(), { grades: [social.grade], count: 10, mode: "random" }).includes(social));
+  assert.deepEqual(selectQuestions([social], new Map(), { grades: [1], count: 10, mode: "random" }), []);
+  const incorrect = groups.map((group, i) => i + 1 === social.grade
+    ? group.map(q => q.id === social.id ? { ...q, sourceGrade: 1 } : q)
+    : group);
+  assert.throws(() => validateQuestions(incorrect, table), /学年/);
+});
