@@ -70,6 +70,7 @@ export function createPad(container, undo, clear) {
       strokes = [];
       active = null;
       canvases = Array.from({ length: Math.min(length, countLimit) }, (_, index) => makeCell(index));
+      container.style.setProperty("--handwriting-columns", Math.max(1, Math.min(canvases.length, 3)));
       container.replaceChildren(...canvases);
       redraw();
     },

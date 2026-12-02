@@ -151,7 +151,6 @@ function renderJudgement() {
   const { result, hint } = session.attempt;
   $("hint").hidden = Boolean(result) || hint === 2;
   $("hint").textContent = hint === 0 ? "第1ヒントを見る" : "第2ヒントを見る";
-  $("instruction").hidden = $("sentence").hidden = Boolean(result);
   $("answer").hidden = !result;
   $("judge-note").hidden = !result;
   $("next").hidden = !result;

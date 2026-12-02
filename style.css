@@ -50,20 +50,8 @@ progress{width:100%;height:10px;accent-color:#258369;display:block;margin:.45rem
 progress::-webkit-progress-bar{background:var(--tint)}
 progress::-webkit-progress-value{background:#258369;border-radius:999px}
 progress::-moz-progress-bar{background:#258369}
-.sentence{
-  writing-mode:vertical-rl;
-  text-orientation:mixed;
-  inline-size:11em;
-  block-size:100%;
-  margin:.55rem 0 .75rem;
-  font-weight:650;
-  font-size:clamp(1.45rem,5.8vw,2.3rem);
-  line-height:1.55;
-  line-break:strict;
-  overflow-wrap:anywhere;
-  overflow-x:auto;
-}
-.target{text-decoration:underline;text-underline-position:right;text-decoration-color:#538c74;text-decoration-thickness:.12em;text-underline-offset:.16em}
+.sentence{font-weight:650;font-size:clamp(1.45rem,5.8vw,2.3rem);line-height:1.65;margin:.45rem 0 .7rem;line-break:strict;overflow-wrap:anywhere}
+.target{text-decoration:underline;text-decoration-color:#538c74;text-decoration-thickness:.12em;text-underline-offset:.16em}
 .answer{background:var(--tint);padding:.65rem .8rem;border-radius:12px;margin:.6rem 0}
 .answer .sentence{margin:.15rem 0}
 .answer strong{color:var(--accent)}
@@ -74,8 +62,8 @@ progress::-moz-progress-bar{background:#258369}
 .hint-cell span{display:block}
 .actions{display:flex;gap:5px;flex-wrap:wrap}
 .pad-head button{padding-inline:.55rem}
-.cells{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(26%,90px),1fr));gap:8px;margin-top:8px}
-canvas{display:block;width:100%;max-width:155px;aspect-ratio:1;border:1px solid var(--border);border-radius:8px;touch-action:none;user-select:none;color:var(--ink);background:linear-gradient(90deg,transparent calc(50% - .5px),var(--border) calc(50% - .5px),var(--border) calc(50% + .5px),transparent calc(50% + .5px)),linear-gradient(transparent calc(50% - .5px),var(--border) calc(50% - .5px),var(--border) calc(50% + .5px),transparent calc(50% + .5px)),var(--bg)}
+.cells{display:grid;grid-template-columns:repeat(var(--handwriting-columns,1),minmax(0,1fr));gap:8px;max-width:calc(var(--handwriting-columns,1) * 380px);margin:8px auto 0}
+canvas{display:block;width:100%;min-width:0;aspect-ratio:1;border:1px solid var(--border);border-radius:8px;touch-action:none;user-select:none;color:var(--ink);background:linear-gradient(90deg,transparent calc(50% - .5px),var(--border) calc(50% - .5px),var(--border) calc(50% + .5px),transparent calc(50% + .5px)),linear-gradient(transparent calc(50% - .5px),var(--border) calc(50% - .5px),var(--border) calc(50% + .5px),transparent calc(50% + .5px)),var(--bg)}
 @media(max-width:600px){
   #quiz{
     margin-left:calc(max(7px,env(safe-area-inset-left)) - max(16px,env(safe-area-inset-left)));
@@ -83,8 +71,6 @@ canvas{display:block;width:100%;max-width:155px;aspect-ratio:1;border:1px solid 
   }
   #quiz .prompt,#quiz .pad{padding-inline:10px}
   #quiz .answer{padding-inline:8px}
-  .cells{grid-template-columns:minmax(0,1fr);justify-items:center;gap:12px}
-  .cells canvas{width:calc(100% - 16px);max-width:360px}
 }
 .judge{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:.55rem 0}
 .judge button{min-height:54px;padding-inline:.35rem}

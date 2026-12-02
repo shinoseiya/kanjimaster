@@ -1,5 +1,5 @@
 const prefix = "story-kanji:" + self.registration.scope + ":";
-const cacheName = prefix + "v9";
+const cacheName = prefix + "v11";
 const url = path => new URL(path, self.registration.scope).href;
 const assets = [
   "./", "./index.html", "./style.css", "./manifest.json",
